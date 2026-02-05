@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Player</title>
+    <link rel="stylesheet" href="./output.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body class="h-screen w-full flex flex-col justify-center items-center">
+    <div
+      class="w-96 bg-[#7AB2B2] rounded-2xl shadow-sm shadow-amber-50 flex flex-col justify-center items-center gap-5"
+    >
+      <div class="flex flex-row justify-between items-center m-5 gap-60">
+        <div class="flex w-6">
+          <img
+            src="./img/back.png"
+            alt="back button"
+            class="w-6 cursor-pointer rounded-sm"
+          />
+        </div>
+
+        <div class="flex w-7">
+          <img
+            src="./img/menu.png"
+            alt="menu button"
+            class="w-6 cursor-pointer rounded-sm"
+          />
+        </div>
+      </div>
+
+      <div class="rounded-full m-5">
+        <img
+          src="./img/WhatsApp Image 2026-02-04 at 10.33.19 PM.jpeg"
+          alt="song image"
+          class="rounded-2xl w-50"
+        />
+      </div>
+
+      <div class="flex flex-col justify-center items-center m-2">
+        <h2 class="text-2xl">Mohsen Chavoshi</h2>
+        <p class="text-sm">Amoo Zanjir Baf</p>
+      </div>
+
+      <audio>
+        <source
+          src="./audio/Mohsen Chavoshi - Amoo Zanjir Baf [ Lyric Video ].mp3"
+          type="audio/mp3"
+        />
+      </audio>
+
+      <div>
+        <input type="range" value="0" class="w-60 cursor-pointer" />
+      </div>
+      <div class="w-70 flex justify-between text-sm text-gray-700 px-1">
+        <span id="current-time">0:00</span>
+        <span id="duration-time">6:00</span>
+      </div>
+
+      <div class="flex flex-row justify-around items-center m-5 gap-5">
+        <div class="w-10 rounded-full">
+          <img
+            src="./img/previous.png"
+            alt="previous song"
+            class="back cursor-pointer rounded-full"
+          />
+        </div>
+        <div class="w-15 rounded-full">
+          <img
+            src="./img/play-button.png"
+            alt="play and stop"
+            class="play cursor-pointer rounded-full"
+          />
+          <img
+            src="./img/play.png"
+            alt="play and stop"
+            class="stop cursor-pointer rounded-full"
+          />
+        </div>
+        <div class="w-10 rounded-full">
+          <img
+            src="./img/next-track.png"
+            alt="next song"
+            class="front cursor-pointer rounded-full w-20"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
