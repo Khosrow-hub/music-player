@@ -1,4 +1,4 @@
-# Web Audio Player
+# Music Player
 
 A functional audio player web application built with HTML, CSS, and JavaScript. Features basic playback controls, progress tracking, and a simple user interface.
 
@@ -115,3 +115,4 @@ This project is provided as-is for educational and personal use.
 ---
 
 **Note**: This project uses a specific audio file ("Amoo Zanjir Baf" by Mohsen Chavoshi) and corresponding album art. Replace these files with your own content if needed.
+
